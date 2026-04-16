@@ -1,1 +1,275 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1200" viewBox="0 0 1800 1200"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFF8EE"/><stop offset="100%" stop-color="#F7EFE2"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFDF8"/><stop offset="100%" stop-color="#FFF7EB"/></linearGradient><filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#9D7C5A" flood-opacity="0.12"/></filter><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8A6847"/></marker><marker id="as" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B69473"/></marker><style>.t{font:700 42px Inter,system-ui,sans-serif;fill:#2A2018;letter-spacing:-.03em}.st{font:500 18px Inter,system-ui,sans-serif;fill:#7A674F}.l{font:700 18px Inter,system-ui,sans-serif;fill:#8C6B49;letter-spacing:.08em}.n{font:600 22px Inter,system-ui,sans-serif;fill:#2D241C}.sm{font:500 15px Inter,system-ui,sans-serif;fill:#6C5A45}.lt{font:700 16px Inter,system-ui,sans-serif;fill:#6C543A;letter-spacing:.06em}.lm{font:500 14px Inter,system-ui,sans-serif;fill:#6F5B46}</style></defs><rect width="1800" height="1200" fill="url(#bg)"/><circle cx="260" cy="170" r="150" fill="#F6E7D4" opacity=".4"/><circle cx="1550" cy="190" r="180" fill="#EFE0CA" opacity=".35"/><circle cx="1460" cy="980" r="220" fill="#F1E1CB" opacity=".25"/><text x="130" y="110" class="t">Hermas Code Flow</text><text x="130" y="146" class="st">Claude-inspired orchestration flow with layered responsibilities and soft brand styling</text><rect x="120" y="210" width="1560" height="250" rx="34" fill="#FFF9F0" opacity=".95"/><rect x="120" y="490" width="1560" height="310" rx="34" fill="#FFF7EC" opacity=".95"/><rect x="120" y="830" width="1560" height="250" rx="34" fill="#FFF9F0" opacity=".95"/><text x="84" y="342" class="l" transform="rotate(-90 84 342)">Interface Layer</text><text x="84" y="648" class="l" transform="rotate(-90 84 648)">Core Layer</text><text x="84" y="958" class="l" transform="rotate(-90 84 958)">Foundation Layer</text><g filter="url(#s)"><rect x="190" y="272" width="240" height="120" rx="28" fill="url(#card)" stroke="#E7D7C4" stroke-width="2"/><rect x="480" y="272" width="220" height="120" rx="28" fill="url(#card)" stroke="#E7D7C4" stroke-width="2"/><rect x="980" y="250" width="260" height="120" rx="28" fill="url(#card)" stroke="#D9C1A7" stroke-width="2"/><rect x="220" y="565" width="260" height="130" rx="30" fill="url(#card)" stroke="#E2D1BC" stroke-width="2"/><rect x="520" y="520" width="280" height="140" rx="30" fill="url(#card)" stroke="#DCC7AE" stroke-width="2"/><rect x="860" y="565" width="280" height="130" rx="30" fill="url(#card)" stroke="#E2D1BC" stroke-width="2"/><rect x="1190" y="520" width="290" height="140" rx="30" fill="url(#card)" stroke="#D7C0A4" stroke-width="2"/><rect x="470" y="900" width="300" height="120" rx="28" fill="url(#card)" stroke="#E0CFBB" stroke-width="2"/><rect x="850" y="900" width="240" height="120" rx="28" fill="url(#card)" stroke="#E0CFBB" stroke-width="2"/><rect x="1180" y="900" width="220" height="120" rx="28" fill="url(#card)" stroke="#D8C2AB" stroke-width="2"/></g><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M430 332C455 332 462 332 480 332" stroke="#8A6847" stroke-width="4" marker-end="url(#a)"/><path d="M700 332C790 332 890 315 980 308" stroke="#B08B69" stroke-width="4" marker-end="url(#as)"/><path d="M1110 370C1110 430 1040 470 980 520" stroke="#A78161" stroke-width="4" marker-end="url(#a)"/><path d="M720 602C790 602 820 602 860 602" stroke="#8A6847" stroke-width="4" marker-end="url(#a)"/><path d="M1140 602C1160 602 1170 602 1190 602" stroke="#8A6847" stroke-width="4" marker-end="url(#a)"/><path d="M1000 695C1000 760 890 820 770 900" stroke="#A78161" stroke-width="4" marker-end="url(#a)"/><path d="M1110 695C1180 755 1230 825 1290 900" stroke="#A78161" stroke-width="4" marker-end="url(#a)"/><path d="M350 695C430 790 520 845 620 900" stroke="#B08B69" stroke-width="4" marker-end="url(#as)"/><path d="M1100 370C1135 430 1145 490 1145 520" stroke="#C6AA8A" stroke-width="3" stroke-dasharray="8 10" marker-end="url(#as)"/><path d="M1350 520C1350 470 1295 410 1140 370" stroke="#C6AA8A" stroke-width="3" stroke-dasharray="8 10" marker-end="url(#as)"/><path d="M660 660C660 720 660 780 620 900" stroke="#B08B69" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#as)"/><path d="M770 960C805 960 825 960 850 960" stroke="#8A6847" stroke-width="4" marker-end="url(#a)"/></g><g text-anchor="middle"><text x="310" y="318" class="n">Client Surface</text><text x="310" y="350" class="sm">UI • chat • input</text><text x="590" y="318" class="n">Gateway</text><text x="590" y="350" class="sm">auth • routing • intake</text><text x="1110" y="308" class="n">Observability</text><text x="1110" y="340" class="sm">logs • traces • metrics</text><text x="350" y="620" class="n">Task Planner</text><text x="350" y="651" class="sm">decompose • schedule • coordinate</text><text x="660" y="576" class="n">Policy Guardrails</text><text x="660" y="608" class="sm">safety • compliance • constraints</text><text x="1000" y="620" class="n">Model Runtime</text><text x="1000" y="651" class="sm">reason • plan • respond</text><text x="1335" y="576" class="n">Tool Runtime</text><text x="1335" y="608" class="sm">execute • call • return</text><text x="620" y="950" class="n">Memory Store</text><text x="620" y="980" class="sm">short-term • long-term</text><text x="970" y="950" class="n">Registry</text><text x="970" y="980" class="sm">tools • schemas • capabilities</text><text x="1290" y="950" class="n">Foundation</text><text x="1290" y="980" class="sm">runtime substrate</text></g><g transform="translate(1345 1010)"><rect x="0" y="0" width="360" height="140" rx="24" fill="#FFFDF9" stroke="#E3D3BF" stroke-width="1.5" filter="url(#s)"/><text x="22" y="30" class="lt">Legend</text><line x1="24" y1="58" x2="76" y2="58" stroke="#8A6847" stroke-width="4" marker-end="url(#a)"/><text x="90" y="62" class="lm">primary flow</text><line x1="24" y1="88" x2="76" y2="88" stroke="#C6AA8A" stroke-width="3" stroke-dasharray="8 10" marker-end="url(#as)"/><text x="90" y="92" class="lm">cross-cutting concern</text><rect x="22" y="104" width="26" height="18" rx="6" fill="#FFF7EB" stroke="#DCC7AE" stroke-width="1.5"/><text x="62" y="118" class="lm">layer node</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="2700" viewBox="0 0 4000 2700"><defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFF8EE"/><stop offset="100%" stop-color="#F5EBDD"/></linearGradient>
+<linearGradient id="cardFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFEFB"/><stop offset="100%" stop-color="#FFF6E9"/></linearGradient>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="12" stdDeviation="18" flood-color="#9a7a58" flood-opacity="0.14"/></filter>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8A6847"/></marker>
+<marker id="arrowSoft" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M0 0L10 5L0 10z" fill="#B89473"/></marker>
+<style>
+.title{font:700 46px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;fill:#2a2018;letter-spacing:-.04em}
+.sub{font:500 18px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;fill:#7a674f}
+.layer{font:700 18px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;fill:#8b6a49;letter-spacing:.12em}
+.legendH{font:700 16px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;fill:#6d5438;letter-spacing:.08em}
+.legendT{font:500 14px Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;fill:#6f5b46}
+</style></defs>
+<rect width="4000" height="2700" fill="url(#bg)"/>
+<circle cx="330" cy="180" r="170" fill="#F4E6D2" opacity="0.55"/>
+<circle cx="3520" cy="240" r="220" fill="#EFE0CA" opacity="0.42"/>
+<circle cx="3370" cy="2340" r="280" fill="#F1E1CB" opacity="0.32"/>
+<circle cx="520" cy="2140" r="210" fill="#EDDCC8" opacity="0.24"/>
+<text x="140" y="112" fill="#2a2018" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="800" text-anchor="start" letter-spacing="-0.01em">Hermes Codebase Map</text>
+<text x="140" y="152" fill="#7a674f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" font-weight="500" text-anchor="start" letter-spacing="-0.01em">Detailed directory and file-function map for the Hermes project</text>
+<text x="140" y="186" fill="#8d7b66" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start" letter-spacing="-0.01em">Warm cream palette · restrained brand styling · generous white space · file-level responsibilities</text>
+<rect x="120" y="220" width="3760" height="520" rx="36" fill="#FFF9F1" stroke="#ECD9C3" stroke-width="1.5" opacity="0.96"/>
+<rect x="120" y="780" width="3760" height="820" rx="36" fill="#FFF7EC" stroke="#E9D4BC" stroke-width="1.5" opacity="0.96"/>
+<rect x="120" y="1660" width="3760" height="840" rx="36" fill="#FFF9F1" stroke="#ECD9C3" stroke-width="1.5" opacity="0.96"/>
+<text x="82" y="470" fill="#8b6a49" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" text-anchor="middle" letter-spacing="-0.01em">Interface Layer</text>
+<g transform="translate(82 470) rotate(-90)"><text x="0" y="0" fill="#8b6a49" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" letter-spacing="0.12em" text-anchor="middle">Interface Layer</text></g>
+<g transform="translate(82 1190) rotate(-90)"><text x="0" y="0" fill="#8b6a49" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" letter-spacing="0.12em" text-anchor="middle">Core Layer</text></g>
+<g transform="translate(82 2065) rotate(-90)"><text x="0" y="0" fill="#8b6a49" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" letter-spacing="0.12em" text-anchor="middle">Foundation Layer</text></g>
+<g filter="url(#shadow)">
+<rect x="180" y="280" width="780" height="360" rx="28" fill="url(#cardFill)" stroke="#c6aa8a" stroke-width="2.2" opacity="1"/>
+<rect x="180" y="280" width="780" height="56" rx="28" fill="#c6aa8a" stroke="#c6aa8a" stroke-width="0" opacity="0.12"/>
+<rect x="198" y="296" width="88" height="26" rx="13" fill="#c6aa8a" stroke="#c6aa8a" stroke-width="0" opacity="0.18"/>
+<text x="243" y="314" fill="#c6aa8a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">ROOT</text>
+<text x="285" y="314" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">cli.py</text>
+<text x="204" y="366" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">terminal interface + top-level orchestration</text>
+<text x="204" y="402" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="204" dy="0">interactive REPL inspired by Claude Code</tspan>
+<tspan x="204" dy="26">loads ~/.hermes/.env and project defaults</tspan>
+<tspan x="204" dy="26">toolset selection, skills selection, single query mode</tspan>
+<tspan x="204" dy="26">fixed input area TUI via prompt_toolkit</tspan>
+<tspan x="204" dy="26">boots agent loop and gateway commands</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1020" y="280" width="1070" height="360" rx="28" fill="url(#cardFill)" stroke="#b78a63" stroke-width="2.2" opacity="1"/>
+<rect x="1020" y="280" width="1070" height="56" rx="28" fill="#b78a63" stroke="#b78a63" stroke-width="0" opacity="0.12"/>
+<rect x="1038" y="296" width="82" height="26" rx="13" fill="#b78a63" stroke="#b78a63" stroke-width="0" opacity="0.18"/>
+<text x="1079" y="314" fill="#b78a63" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">DIR</text>
+<text x="1125" y="314" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">hermes_cli/</text>
+<text x="1044" y="366" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">CLI package: command router, config, UI, model control</text>
+<text x="1044" y="402" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="1044" dy="0">main.py — argparse entrypoint for hermes subcommands</tspan>
+<tspan x="1044" dy="26">commands.py — central slash-command registry + aliases</tspan>
+<tspan x="1044" dy="26">config.py — YAML/env merge + env expansion</tspan>
+<tspan x="1044" dy="26">setup.py — first-run setup wizard and prompts</tspan>
+<tspan x="1044" dy="26">skin_engine.py — theming, banners, spinner faces, branding</tspan>
+<tspan x="1044" dy="26">skills_hub.py — browse, search, install skills</tspan>
+<tspan x="1044" dy="26">models.py — provider/model catalogs and metadata</tspan>
+<tspan x="1044" dy="26">model_switch.py — shared model switching pipeline</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="2140" y="280" width="640" height="360" rx="28" fill="url(#cardFill)" stroke="#d0b08e" stroke-width="2.2" opacity="1"/>
+<rect x="2140" y="280" width="640" height="56" rx="28" fill="#d0b08e" stroke="#d0b08e" stroke-width="0" opacity="0.12"/>
+<rect x="2158" y="296" width="88" height="26" rx="13" fill="#d0b08e" stroke="#d0b08e" stroke-width="0" opacity="0.18"/>
+<text x="2203" y="314" fill="#d0b08e" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">FILE</text>
+<text x="2245" y="314" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="-0.01em">hermes_cli/gateway.py</text>
+<text x="2164" y="366" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">bridge between CLI commands and messaging gateway</text>
+<text x="2164" y="402" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="500" text-anchor="start">
+<tspan x="2164" dy="0">routes gateway lifecycle commands from the CLI</tspan>
+<tspan x="2164" dy="26">start/stop/status/install/uninstall flows</tspan>
+<tspan x="2164" dy="26">keeps gateway actions consistent with main CLI UX</tspan>
+<tspan x="2164" dy="26">uses shared config and service helpers</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="2820" y="280" width="1000" height="360" rx="28" fill="url(#cardFill)" stroke="#c8a882" stroke-width="2.2" opacity="1"/>
+<rect x="2820" y="280" width="1000" height="56" rx="28" fill="#c8a882" stroke="#c8a882" stroke-width="0" opacity="0.12"/>
+<rect x="2838" y="296" width="88" height="26" rx="13" fill="#c8a882" stroke="#c8a882" stroke-width="0" opacity="0.18"/>
+<text x="2883" y="314" fill="#c8a882" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">GROUP</text>
+<text x="2925" y="314" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="-0.01em">Support UI files</text>
+<text x="2844" y="366" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">small files that polish the interactive experience</text>
+<text x="2844" y="402" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="500" text-anchor="start">
+<tspan x="2844" dy="0">banner.py — ASCII branding and version label</tspan>
+<tspan x="2844" dy="26">status.py — component health and runtime state</tspan>
+<tspan x="2844" dy="26">clipboard.py — copy output and snippets</tspan>
+<tspan x="2844" dy="26">tips.py — contextual hints</tspan>
+<tspan x="2844" dy="26">auth.py — auth helpers for providers and tools</tspan>
+<tspan x="2844" dy="26">platforms.py — platform menus and helpers</tspan>
+<tspan x="2844" dy="26">tools_config.py — enable/disable toolsets</tspan>
+</text>
+</g>
+<path d="M 960 460 C 990 460, 995 460, 1020 460" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2090 460 C 2120 460, 2130 460, 2140 460" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2140 570 C 2100 680, 1960 760, 1760 810" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#shadow)">
+<rect x="180" y="840" width="760" height="640" rx="28" fill="url(#cardFill)" stroke="#c79d74" stroke-width="2.2" opacity="1"/>
+<rect x="180" y="840" width="760" height="56" rx="28" fill="#c79d74" stroke="#c79d74" stroke-width="0" opacity="0.12"/>
+<rect x="198" y="856" width="88" height="26" rx="13" fill="#c79d74" stroke="#c79d74" stroke-width="0" opacity="0.18"/>
+<text x="243" y="874" fill="#c79d74" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">ROOT</text>
+<text x="285" y="874" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">run_agent.py</text>
+<text x="204" y="926" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">conversation loop + model/tool execution engine</text>
+<text x="204" y="962" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="204" dy="0">AIAgent class owns the synchronous agent loop</tspan>
+<tspan x="204" dy="26">loads env, model clients, and runtime helpers</tspan>
+<tspan x="204" dy="26">builds prompts, calls models, dispatches tools</tspan>
+<tspan x="204" dy="26">tracks errors, retries, failover, and cleanup</tspan>
+<tspan x="204" dy="26">supports memory, context compression, trajectory saving</tspan>
+<tspan x="204" dy="26">shared entry for CLI, ACP, batch runner, and envs</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="980" y="840" width="840" height="640" rx="28" fill="url(#cardFill)" stroke="#b58b61" stroke-width="2.2" opacity="1"/>
+<rect x="980" y="840" width="840" height="56" rx="28" fill="#b58b61" stroke="#b58b61" stroke-width="0" opacity="0.12"/>
+<rect x="998" y="856" width="82" height="26" rx="13" fill="#b58b61" stroke="#b58b61" stroke-width="0" opacity="0.18"/>
+<text x="1039" y="874" fill="#b58b61" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">DIR</text>
+<text x="1085" y="874" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">model_tools.py + toolsets.py</text>
+<text x="1004" y="926" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">tool discovery, validation, and async bridging</text>
+<text x="1004" y="962" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="1004" dy="0">imports tools.registry and all tool modules</tspan>
+<tspan x="1004" dy="26">builds tool definitions for model API calls</tspan>
+<tspan x="1004" dy="26">handle_function_call() executes a tool by name</tspan>
+<tspan x="1004" dy="26">persistent event loops avoid closed-loop errors</tspan>
+<tspan x="1004" dy="26">toolset validation and requirement checks</tspan>
+<tspan x="1004" dy="26">batch runner and CLI both consume this layer</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1880" y="840" width="980" height="640" rx="28" fill="url(#cardFill)" stroke="#d1b08c" stroke-width="2.2" opacity="1"/>
+<rect x="1880" y="840" width="980" height="56" rx="28" fill="#d1b08c" stroke="#d1b08c" stroke-width="0" opacity="0.12"/>
+<rect x="1898" y="856" width="82" height="26" rx="13" fill="#d1b08c" stroke="#d1b08c" stroke-width="0" opacity="0.18"/>
+<text x="1939" y="874" fill="#d1b08c" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">DIR</text>
+<text x="1985" y="874" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">agent/</text>
+<text x="1904" y="926" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">prompt assembly, memory, compression, display, routing</text>
+<text x="1904" y="962" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="1904" dy="0">prompt_builder.py — system prompt assembly and context files</tspan>
+<tspan x="1904" dy="26">memory_manager.py — merge persistent and ephemeral memory</tspan>
+<tspan x="1904" dy="26">context_compressor.py — keep long sessions within limits</tspan>
+<tspan x="1904" dy="26">model_metadata.py — context sizes, token estimates, provider data</tspan>
+<tspan x="1904" dy="26">display.py — spinner, previews, cute tool messages</tspan>
+<tspan x="1904" dy="26">trajectory.py — save and compact conversation traces</tspan>
+<tspan x="1904" dy="26">prompt_caching.py — Anthropic cache-control helpers</tspan>
+<tspan x="1904" dy="26">error_classifier.py — API failure categorization and failover</tspan>
+<tspan x="1904" dy="26">smart_model_routing.py — model selection heuristics</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="2940" y="840" width="880" height="640" rx="28" fill="url(#cardFill)" stroke="#a67e57" stroke-width="2.2" opacity="1"/>
+<rect x="2940" y="840" width="880" height="56" rx="28" fill="#a67e57" stroke="#a67e57" stroke-width="0" opacity="0.12"/>
+<rect x="2958" y="856" width="82" height="26" rx="13" fill="#a67e57" stroke="#a67e57" stroke-width="0" opacity="0.18"/>
+<text x="2999" y="874" fill="#a67e57" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">DIR</text>
+<text x="3045" y="874" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">tools/</text>
+<text x="2964" y="926" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">tool registry + executable capabilities</text>
+<text x="2964" y="962" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="2964" dy="0">registry.py — single source of truth for tool schemas + handlers</tspan>
+<tspan x="2964" dy="26">terminal_tool.py — shell execution and environment isolation</tspan>
+<tspan x="2964" dy="26">browser_tool.py — browser automation</tspan>
+<tspan x="2964" dy="26">web_tools.py — search and web retrieval</tspan>
+<tspan x="2964" dy="26">file_tools.py — read/write/search/patch file operations</tspan>
+<tspan x="2964" dy="26">approval.py — risky command detection and approvals</tspan>
+<tspan x="2964" dy="26">delegate_tool.py — subagent spawning and delegation</tspan>
+<tspan x="2964" dy="26">process_registry.py — background process tracking</tspan>
+<tspan x="2964" dy="26">code_execution_tool.py — sandboxed code execution</tspan>
+<tspan x="2964" dy="26">tool_result_storage.py — persistence and turn-budget control</tspan>
+</text>
+</g>
+<path d="M 940 1160 C 955 1160, 965 1160, 980 1160" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1820 1160 C 1840 1160, 1850 1160, 1880 1160" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2860 1160 C 2890 1160, 2920 1160, 2940 1160" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 560 1080 C 700 980, 820 930, 980 910" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2260 1480 C 2220 1610, 2100 1670, 1940 1680" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 3100 1480 C 3140 1600, 3260 1670, 3420 1730" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g filter="url(#shadow)">
+<rect x="180" y="1740" width="920" height="600" rx="28" fill="url(#cardFill)" stroke="#bb936a" stroke-width="2.2" opacity="1"/>
+<rect x="180" y="1740" width="920" height="56" rx="28" fill="#bb936a" stroke="#bb936a" stroke-width="0" opacity="0.12"/>
+<rect x="198" y="1756" width="82" height="26" rx="13" fill="#bb936a" stroke="#bb936a" stroke-width="0" opacity="0.18"/>
+<text x="239" y="1774" fill="#bb936a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">DIR</text>
+<text x="285" y="1774" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">gateway/</text>
+<text x="204" y="1826" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">messaging platform runtime + delivery orchestration</text>
+<text x="204" y="1862" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="204" dy="0">run.py — gateway lifecycle, startup, and event routing</tspan>
+<tspan x="204" dy="26">platforms/ — Telegram, Discord, Slack, WhatsApp, Signal, etc.</tspan>
+<tspan x="204" dy="26">session.py — multi-platform session persistence</tspan>
+<tspan x="204" dy="26">hooks.py — builtin hooks and lifecycle callbacks</tspan>
+<tspan x="204" dy="26">delivery.py — routing and delivery target resolution</tspan>
+<tspan x="204" dy="26">config.py — platform configuration and env bridging</tspan>
+<tspan x="204" dy="26">mirror.py — mirrored chats / cross-platform sync</tspan>
+<tspan x="204" dy="26">pairing.py — pairing flows and onboarding</tspan>
+<tspan x="204" dy="26">status.py — health and runtime status</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1160" y="1740" width="760" height="600" rx="28" fill="url(#cardFill)" stroke="#cfb18b" stroke-width="2.2" opacity="1"/>
+<rect x="1160" y="1740" width="760" height="56" rx="28" fill="#cfb18b" stroke="#cfb18b" stroke-width="0" opacity="0.12"/>
+<rect x="1178" y="1756" width="82" height="26" rx="13" fill="#cfb18b" stroke="#cfb18b" stroke-width="0" opacity="0.18"/>
+<text x="1219" y="1774" fill="#cfb18b" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">DIR</text>
+<text x="1265" y="1774" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">acp_adapter/</text>
+<text x="1184" y="1826" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">editor protocol bridge for VS Code, Zed, JetBrains</text>
+<text x="1184" y="1862" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="1184" dy="0">server.py — ACP server exposing Hermes as an agent</tspan>
+<tspan x="1184" dy="26">auth.py — provider detection and auth support</tspan>
+<tspan x="1184" dy="26">session.py — ACP session lifecycle management</tspan>
+<tspan x="1184" dy="26">events.py — message, thinking, and step callbacks</tspan>
+<tspan x="1184" dy="26">permissions.py — approval callback wiring</tspan>
+<tspan x="1184" dy="26">tools.py — ACP-facing tool surface</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="1980" y="1740" width="760" height="600" rx="28" fill="url(#cardFill)" stroke="#a97f56" stroke-width="2.2" opacity="1"/>
+<rect x="1980" y="1740" width="760" height="56" rx="28" fill="#a97f56" stroke="#a97f56" stroke-width="0" opacity="0.12"/>
+<rect x="1998" y="1756" width="88" height="26" rx="13" fill="#a97f56" stroke="#a97f56" stroke-width="0" opacity="0.18"/>
+<text x="2043" y="1774" fill="#a97f56" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">GROUP</text>
+<text x="2085" y="1774" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">cron/ + hermes_state.py</text>
+<text x="2004" y="1826" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">background scheduling and persistent session storage</text>
+<text x="2004" y="1862" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="2004" dy="0">cron/scheduler.py — tick-based job execution and locking</tspan>
+<tspan x="2004" dy="26">cron/jobs.py — job queue, persistence, and status updates</tspan>
+<tspan x="2004" dy="26">hermes_state.py — SQLite sessions, FTS5 search, WAL mode</tspan>
+<tspan x="2004" dy="26">session source tagging for cli / gateway / provider views</tspan>
+<tspan x="2004" dy="26">parent_session_id chains after compression splits</tspan>
+</text>
+</g>
+<g filter="url(#shadow)">
+<rect x="2800" y="1740" width="920" height="600" rx="28" fill="url(#cardFill)" stroke="#c7a27e" stroke-width="2.2" opacity="1"/>
+<rect x="2800" y="1740" width="920" height="56" rx="28" fill="#c7a27e" stroke="#c7a27e" stroke-width="0" opacity="0.12"/>
+<rect x="2818" y="1756" width="88" height="26" rx="13" fill="#c7a27e" stroke="#c7a27e" stroke-width="0" opacity="0.18"/>
+<text x="2863" y="1774" fill="#c7a27e" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="0.12em">GROUP</text>
+<text x="2905" y="1774" fill="#2f241a" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="-0.01em">environments/ + tests/ + docs/</text>
+<text x="2824" y="1826" fill="#8b7359" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600" text-anchor="start" letter-spacing="-0.01em">evaluation, integration, and project support</text>
+<text x="2824" y="1862" fill="#5c4f3f" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" font-weight="500" text-anchor="start">
+<tspan x="2824" dy="0">environments/ — RL / benchmark / web research testbeds</tspan>
+<tspan x="2824" dy="26">agent_loop.py — environment loop for model interaction</tspan>
+<tspan x="2824" dy="26">tool_call_parsers/ — provider-specific tool call parsing</tspan>
+<tspan x="2824" dy="26">tests/ — large pytest suite for core behavior and regressions</tspan>
+<tspan x="2824" dy="26">docs/ — setup, specs, migration, and usage guides</tspan>
+<tspan x="2824" dy="26">.github/workflows/ — CI, docs, docker, security checks</tspan>
+</text>
+</g>
+<path d="M 1100 2040 C 1120 2040, 1140 2040, 1160 2040" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1920 2040 C 1945 2040, 1960 2040, 1980 2040" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2740 2040 C 2770 2040, 2790 2040, 2800 2040" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 640 1740 C 640 1660, 730 1580, 860 1480" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1540 1740 C 1540 1600, 1500 1560, 1440 1480" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 2340 1740 C 2340 1600, 2280 1560, 2200 1480" stroke="#b89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="120" y="2520" width="3760" height="120" rx="24" fill="#FFFDF8" stroke="#E2CDB8" stroke-width="1.4" opacity="0.98"/>
+<text x="150" y="2560" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="800" text-anchor="start" letter-spacing="-0.01em">Support files</text>
+<rect x="300" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="450" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">batch_runner.py</text>
+<rect x="640" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="790" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">hermes_constants.py</text>
+<rect x="980" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="1130" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">hermes_logging.py</text>
+<rect x="1320" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="1470" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">Dockerfile</text>
+<rect x="1660" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="1810" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">flake.nix</text>
+<rect x="2000" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="2150" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">.env.example</text>
+<rect x="2340" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="2490" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">cli-config.yaml.example</text>
+<rect x="2680" y="2538" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="2830" y="2561" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">assets/banner.png</text>
+<rect x="300" y="2580" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="450" y="2603" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">docker/</text>
+<rect x="650" y="2580" width="300" height="34" rx="17" fill="#F7EBDD" stroke="#D8C2AB" stroke-width="1.2" opacity="1"/>
+<text x="800" y="2603" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="-0.01em">docs/</text>
+<rect x="3180" y="2480" width="620" height="210" rx="24" fill="#FFFDF9" stroke="#E2CDB8" stroke-width="1.5" opacity="1"/>
+<text x="3210" y="2514" fill="#6d5438" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="800" text-anchor="start" letter-spacing="-0.01em">Legend</text>
+<line x1="3216" y1="2550" x2="3270" y2="2550" stroke="#8a6847" stroke-width="3" marker-end="url(#arrow)" opacity="1" stroke-linecap="round"/>
+<text x="3290" y="2555" fill="#6f5b46" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="500" text-anchor="start" letter-spacing="-0.01em">primary flow</text>
+<line x1="3216" y1="2584" x2="3270" y2="2584" stroke="#B89473" stroke-width="3" stroke-dasharray="10 10" marker-end="url(#arrowSoft)" opacity="1" stroke-linecap="round"/>
+<text x="3290" y="2589" fill="#6f5b46" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="500" text-anchor="start" letter-spacing="-0.01em">cross-cutting concern</text>
+<rect x="3216" y="2612" width="28" height="18" rx="5" fill="#FFF6E9" stroke="#CFAF8A" stroke-width="1.2" opacity="1"/>
+<text x="3262" y="2627" fill="#6f5b46" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="500" text-anchor="start" letter-spacing="-0.01em">directory / file card</text>
+</svg>
